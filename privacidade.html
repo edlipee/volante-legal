@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Volante</title>
+  <style>
+    :root { --bg:#0B0D10; --card:#14181F; --border:#27303D; --text:#F3F5F8; --muted:#A5B1C2; --accent:#22C55E; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding:24px 16px 48px; }
+    main { max-width:820px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:28px 24px; }
+    nav { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid var(--border); }
+    nav a { color:var(--text); text-decoration:none; font-size:14px; padding:6px 12px; border:1px solid var(--border); border-radius:8px; }
+    nav a.active { border-color:var(--accent); color:var(--accent); font-weight:600; }
+    h1 { margin:0 0 6px; font-size:26px; }
+    h2 { margin:26px 0 10px; font-size:18px; color:var(--accent); }
+    p, li { color:var(--text); font-size:15px; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:20px; }
+    ul { padding-left:20px; }
+    a { color:var(--accent); }
+    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="privacidade.html" class="active">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+      <a href="exclusao.html">Exclusão de Conta</a>
+    </nav>
+
+    <h1>Política de Privacidade — Volante</h1>
+    <p class="meta">Última atualização: 09 de dezembro de 2026 • Pacote Android: <code>com.volanteapp.mobile</code></p>
+
+    <p>Esta Política de Privacidade descreve como <strong>Eduardo Felipe Silveira</strong> ("Desenvolvedor"), responsável pelo aplicativo <strong>Volante</strong> (<code>com.volanteapp.mobile</code>), coleta, utiliza, armazena e protege os dados pessoais dos usuários, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018) e as políticas da Google Play.</p>
+
+    <h2>1. Dados que coletamos e por que coletamos</h2>
+    <p>O Volante funciona prioritariamente no dispositivo do usuário (armazenamento local). A coleta de dados na nuvem ocorre apenas quando o usuário opta por criar uma conta, fazer login ou assinar o plano <strong>Volante Pro</strong>.</p>
+    <ul>
+      <li><strong>Dados de conta e autenticação:</strong> endereço de e-mail e identificador único de usuário (via cadastro por e-mail/senha ou Login com Google), utilizados exclusivamente para autenticar o acesso, sincronizar o backup na nuvem e vincular eventual assinatura do Volante Pro.</li>
+      <li><strong>Dados financeiros e operacionais inseridos pelo usuário:</strong> informações de veículos cadastrados (apelido/identificação e odômetro), lançamentos de receitas, abastecimentos, despesas, serviços/manutenções, turnos de trabalho, metas e saldo inicial — utilizados exclusivamente para gerar cálculos, histórico, resumos e relatórios para o próprio usuário.</li>
+      <li><strong>Dados de assinatura (Volante Pro):</strong> identificador do plano contratado, status de validade e tokens técnicos de validação da assinatura fornecidos pela Google Play. O Volante <strong>não</strong> coleta, processa nem armazena números de cartão de crédito, senhas bancárias ou dados de pagamento. Toda a cobrança é processada exclusivamente pela Google Play Store.</li>
+      <li><strong>Dados técnicos essenciais:</strong> carimbos de data/hora de sincronização e informações técnicas mínimas necessárias para manter o funcionamento, a segurança contra fraudes e a integridade do banco de dados.</li>
+    </ul>
+
+    <h2>2. Armazenamento, segurança e provedores de serviço</h2>
+    <ul>
+      <li><strong>Armazenamento local:</strong> os registros ficam gravados localmente no aparelho do usuário (SQLite).</li>
+      <li><strong>Armazenamento em nuvem:</strong> utilizamos a infraestrutura da <strong>Supabase</strong> para autenticação e sincronização em nuvem. Todos os dados trafegam com criptografia em trânsito (HTTPS/TLS) e são isolados por usuário por meio de políticas de segurança em nível de linha (Row Level Security — RLS).</li>
+      <li><strong>Serviços Google:</strong> utilizamos o Google Play Billing para gestão de assinaturas e, quando escolhido pelo usuário, o Login com Google para autenticação.</li>
+    </ul>
+
+    <h2>3. Compartilhamento de dados</h2>
+    <p>O Desenvolvedor <strong>não vende, não aluga e não compartilha</strong> dados pessoais ou financeiros dos usuários com terceiros para fins publicitários, marketing ou corretagem de dados. O compartilhamento limita-se estritamente aos provedores de infraestrutura técnica indispensáveis à operação do aplicativo (Supabase e Google Play) ou ao cumprimento de obrigação legal ou ordem judicial.</p>
+
+    <h2>4. Retenção e exclusão de dados e conta</h2>
+    <p>Os dados permanecem armazenados enquanto o usuário mantiver o uso do aplicativo ou sua conta ativa. A qualquer momento, o usuário pode:</p>
+    <ul>
+      <li><strong>Exclusão parcial (limpeza de dados financeiros):</strong> apagar veículos, lançamentos, metas e saldo inicial mantendo a conta ativa em <em>Configurações &gt; Conta</em> no aplicativo, ou excluir um veículo específico e seu histórico na aba <em>Garagem</em>.</li>
+      <li><strong>Exclusão total da conta e dados:</strong> excluir definitivamente a conta e todos os registros na nuvem e no aparelho em <em>Configurações &gt; Conta &gt; Excluir conta e dados</em> no aplicativo, ou solicitar pela página <a href="exclusao.html">Exclusão de Conta</a> ou pelo e-mail <a href="mailto:suporte.volanteapp@gmail.com">suporte.volanteapp@gmail.com</a>.</li>
+      <li><strong>Prazos:</strong> a exclusão pelo aplicativo é imediata; solicitações por e-mail/web são concluídas em até 15 (quinze) dias corridos.</li>
+      <li><strong>Assinaturas ativas:</strong> excluir a conta no Volante não cancela automaticamente assinaturas recorrentes na Google Play. O cancelamento deve ser feito em <em>Google Play Store &gt; Pagamentos e assinaturas</em>.</li>
+    </ul>
+
+    <h2>5. Direitos do titular (LGPD)</h2>
+    <p>Nos termos do art. 18 da LGPD, o usuário pode solicitar confirmação da existência de tratamento, acesso, correção de dados, portabilidade/exportação (disponível também em <code>.csv</code> dentro do aplicativo) e eliminação dos dados pessoais pelo e-mail <a href="mailto:suporte.volanteapp@gmail.com">suporte.volanteapp@gmail.com</a>.</p>
+
+    <h2>6. Público-alvo</h2>
+    <p>O Volante é uma ferramenta de controle financeiro destinada a maiores de 18 anos e não é direcionado a crianças ou adolescentes. Não coletamos intencionalmente dados de menores de idade.</p>
+
+    <h2>7. Alterações nesta Política</h2>
+    <p>Esta Política poderá ser atualizada para refletir melhorias no aplicativo ou exigências legais. A data da última revisão estará sempre indicada no topo desta página.</p>
+
+    <h2>8. Contato e responsável</h2>
+    <p>Responsável: <strong>Eduardo Felipe Silveira</strong><br />E-mail: <a href="mailto:suporte.volanteapp@gmail.com">suporte.volanteapp@gmail.com</a></p>
+
+    <footer>© 2026 Volante — Desenvolvido por Eduardo Felipe Silveira.</footer>
+  </main>
+</body>
+</html>
